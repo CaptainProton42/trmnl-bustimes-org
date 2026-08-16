@@ -1,0 +1,20 @@
+<div class="layout layout--top">
+  <table class="table" id="{{departureTable}}">
+    <thead>
+      <tr>
+        <th id="Bus" hidden><span class="title">Bus</span></th>
+        <th id="To" hidden><span class="title">Direction</span></th>
+        <th id="Scheduled" hidden><span class="title">Due</span></th>
+        <th id="Expected" hidden><span class="title">Exp.</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Script inserts departure data here. -->
+    </tbody>
+  </table>
+</div>
+
+<div class="title_bar">
+  <span class="title">{{ IDX_1.common_name }} ({{IDX_1.indicator}})</span>
+  <span class="instance">{{ trmnl.system.timestamp_utc | date: "%s" | date: "%H:%M" }}</span>
+</div>
